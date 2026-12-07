@@ -1,7 +1,15 @@
 {
   "orcid": "0000-0002-5028-5716",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "publications": [
+    {
+      "year": 2026,
+      "published": "2026-12-01",
+      "title": "New technology for personalized planning and simulation in shoulder surgery",
+      "journal": "Clinics in Shoulder and Elbow",
+      "doi": "10.5397/cise.2026.00815",
+      "authors": "Ryu SM, Shin K, et al."
+    },
     {
       "year": 2026,
       "published": "2026-10-22",
