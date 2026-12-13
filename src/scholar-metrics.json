@@ -1,7 +1,7 @@
 {
   "profileId": "prJCNYoAAAAJ",
-  "checked": "2026-12-11",
-  "citations": 1139,
+  "checked": "2026-12-13",
+  "citations": 1144,
   "hIndex": 15,
   "i10Index": 18,
   "trend": [
@@ -11,7 +11,7 @@
     },
     {
       "year": 2021,
-      "count": 84
+      "count": 85
     },
     {
       "year": 2022,
@@ -19,7 +19,7 @@
     },
     {
       "year": 2023,
-      "count": 171
+      "count": 172
     },
     {
       "year": 2024,
@@ -31,7 +31,7 @@
     },
     {
       "year": 2026,
-      "count": 215
+      "count": 218
     }
   ]
 }
